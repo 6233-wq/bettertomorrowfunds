@@ -3225,3 +3225,79 @@ body {
     width: 100%;
   }
 }
+
+/* =========================================
+   BETTERTOMORROWFUNDS — UNIFIED STATISTICS
+   ========================================= */
+
+.fundraising-stats {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 24px;
+  width: 100%;
+  max-width: 1180px;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+.fundraising-stat,
+.fundraising-stat:first-child {
+  width: 100%;
+  min-width: 0;
+  min-height: 170px;
+  box-sizing: border-box;
+
+  padding: 28px 24px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+}
+
+.stat-number {
+  width: 100%;
+  margin: 0 0 16px;
+
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 48px !important;
+  line-height: 1.15;
+  letter-spacing: -1px;
+
+  white-space: nowrap;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.fundraising-stat p {
+  width: 100%;
+  max-width: 230px;
+  margin: 0;
+
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: center;
+  overflow-wrap: normal;
+}
+
+/* Mobile: stack cards without changing their typography */
+
+@media (max-width: 750px) {
+  .fundraising-stats {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 16px;
+  }
+
+  .fundraising-stat,
+  .fundraising-stat:first-child {
+    min-height: 170px;
+    padding: 28px 24px;
+  }
+
+  .stat-number {
+    font-size: 48px !important;
+  }
+}
